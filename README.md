@@ -8,7 +8,6 @@ crea cartelle:
 makedir '.\loraflux2'
 makedirs '.\output'
 scarica il rar: lora flux 2: hugginface_download : Asprho/megalora
-scarica lora 2 bndg: huggin_face_download: 'Asprho/bndg'
 scarica il rar bndg e disizzipalo e mettilo nella cartella loraflux2    
 disizzippa i files rar e metti tutte le lora scaricate da hugging face nei due link nella cartella loraflux2
 disizzima file images moss.7z
