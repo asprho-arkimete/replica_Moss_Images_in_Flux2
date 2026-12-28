@@ -63,6 +63,8 @@ I comandi sono per PowerShell.
 
 3. Estrai gli archivi e copia tutti i file `.safetensors` direttamente in `loraflux2` (le sottocartelle non vengono lette).
 
+4. estrai anche archivio: images moss.7z, per imagini di riferimento PSS TORTE
+
 ## Avvio
 
 ```powershell
