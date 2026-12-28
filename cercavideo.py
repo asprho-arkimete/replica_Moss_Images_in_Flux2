@@ -25,7 +25,7 @@ QUATTRO_BIT = True  # meno memoria video; False se hai almeno 20 GB
 # ----------------------
 
 # incolla qui la chiave di serper.dev, tra le virgolette
-CHIAVE_SERPER = "5da6f1a1a6f58c741f055faadd5ff920416f00a5"
+CHIAVE_SERPER = "inserisci la tua chiave"
 if CHIAVE_SERPER:
     os.environ["SERPER_API_KEY"] = CHIAVE_SERPER
 
